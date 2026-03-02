@@ -91,10 +91,10 @@ export default function About() {
             <div className="max-w-2xl space-y-4 text-sm text-neutral-700 leading-relaxed">
               <p>
                 Our Japan-side coordinator is based in{" "}
-                <strong className="text-neutral-900">Kasugai, Aichi Prefecture</strong> — within the Greater Nagoya industrial and commercial corridor, with access to Tokyo and Osaka.
+                <strong className="text-neutral-900">Osaka, Japan</strong> — a central commercial hub with direct access to Tokyo, Nagoya, and key B2B trade channels across western Japan.
               </p>
               <p>
-                Kasugai provides direct access to Japan's manufacturing heartland and serves as a practical base for meeting distributors, attending trade shows, and maintaining ongoing relationships without requiring our clients to relocate or establish a Japan entity.
+                Osaka provides practical access to Japan's distribution networks and serves as a base for meeting distributors, attending trade shows, and maintaining ongoing relationships without requiring our clients to relocate or establish a Japan entity.
               </p>
               <p>
                 Our Malaysia-side coordination is conducted remotely, with structured reporting back to your team after each Japan-side engagement.

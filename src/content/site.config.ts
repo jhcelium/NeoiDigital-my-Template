@@ -34,7 +34,7 @@ export type SiteConfig = {
   hubLink: string;
   /** Legal company name for footer */
   company: string;
-  /** Show Kasugai, Aichi local-presence block when true */
+  /** Show Osaka, Japan local-presence block when true */
   localPresence: boolean;
   /** Social-proof bullets (3–5 short factual points) */
   socialProofBullets: string[];
@@ -76,7 +76,7 @@ export const SITE_PRESETS: Record<string, SiteConfig> = {
       "japan market entry consulting firm in japan",
       "malaysia company expanding to japan step by step",
       "japan market entry risk and distributor selection",
-      "japan b2b market entry support kasugai aichi",
+      "japan b2b market entry support osaka japan",
     ],
     primaryCTA: {
       label: "Start Your Japan Market Entry",
@@ -86,7 +86,7 @@ export const SITE_PRESETS: Record<string, SiteConfig> = {
     company: "NeoiDigital",
     localPresence: true,
     socialProofBullets: [
-      "Japan-based coordinator in Kasugai, Aichi",
+      "Japan-based coordinator in Osaka, Japan",
       "Direct distributor network across key product categories",
       "Structured 4-phase entry process for B2B markets",
       "Malaysia–Japan bilingual communication support",
@@ -297,7 +297,7 @@ export const SITE_PRESETS: Record<string, SiteConfig> = {
       "Pre-show briefing on buyer and distributor profiles",
       "On-the-ground support during show days",
       "Post-show follow-up coordination with qualified contacts",
-      "Japan-based coordinator in Kasugai, Aichi",
+      "Japan-based coordinator in Osaka, Japan",
     ],
     faq: [
       {
@@ -344,13 +344,13 @@ export const SITE_PRESETS: Record<string, SiteConfig> = {
       "japan in market presence",
       "japan b2b meeting support",
       "japan relationship building support",
-      "kasugai aichi business support",
+      "osaka japan business support",
     ],
     longTailKeywords: [
       "why local presence in japan matters for b2b",
       "japan on the ground support for malaysian companies",
       "local presence in japan for distributor meetings",
-      "japan market entry with kasugai aichi based team",
+      "japan market entry with osaka japan based team",
       "japan follow up and relationship management service",
     ],
     primaryCTA: {
@@ -361,7 +361,7 @@ export const SITE_PRESETS: Record<string, SiteConfig> = {
     company: "NeoiDigital",
     localPresence: true,
     socialProofBullets: [
-      "Physical base in Kasugai, Aichi — central Japan corridor",
+      "Physical base in Osaka, Japan — central trade and distribution hub",
       "Meeting attendance and bilingual facilitation",
       "Regular relationship check-ins with distributors",
       "No full relocation or Japan entity required",
@@ -381,7 +381,7 @@ export const SITE_PRESETS: Record<string, SiteConfig> = {
       {
         question: "Where are you physically based in Japan?",
         answer:
-          "Our coordinator is based in Kasugai, Aichi Prefecture — within the Greater Nagoya area, which is a significant industrial and commercial hub accessible to Tokyo and Osaka.",
+          "Our coordinator is based in Osaka, Japan — a central commercial hub with direct access to Tokyo, Nagoya, and key distribution networks across western Japan.",
       },
       {
         question: "What activities can your local coordinator handle?",
